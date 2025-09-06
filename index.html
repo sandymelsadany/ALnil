@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فندق النيل | الفندق الفاخر في القاهرة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Tajawal', sans-serif;
+        }
+        .hero-overlay {
+            background: linear-gradient(to right, rgba(0, 36, 91, 0.7), rgba(0, 36, 91, 0.3));
+        }
+        .calligraphy {
+            font-family: 'Traditional Arabic', 'Arial', sans-serif;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-blue-900/90 backdrop-blur-sm text-white sticky top-0 z-50 shadow-lg transition-all duration-300 hover:bg-blue-900">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <i data-feather="star" class="text-yellow-400 animate-pulse"></i>
+                    <span class="text-xl font-bold tracking-wider">فندق النيل</span>
+                </div>
+                <div class="hidden md:flex gap-x-8">
+                <a href="#home" class="hover:text-yellow-400 transition-all duration-200 transform hover:-translate-y-1">الرئيسية</a>
+                <a href="#about" class="hover:text-yellow-400 transition-all duration-200 transform hover:-translate-y-1">عن الفندق</a>
+                <a href="#rooms" class="hover:text-yellow-400 transition-all duration-200 transform hover:-translate-y-1">الغرف</a>
+                <a href="#restaurants" class="hover:text-yellow-400 transition-all duration-200 transform hover:-translate-y-1">المطاعم</a>
+                <a href="#contact" class="hover:text-yellow-400 transition-all duration-200 transform hover:-translate-y-1">اتصل بنا</a>
+                </div>
+
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-black/30 z-10"></div>
+        <div class="absolute inset-0 animate-[pan_30s_linear_infinite]">
+            <img src="http://static.photos/cityscape/1200x630/42" alt="فندق النيل" class="w-full h-full object-cover">
+        </div>
+        <div class="container mx-auto px-6 z-20 text-center text-white">
+            <h1 class="calligraphy text-5xl md:text-7xl font-bold mb-6 animate-[fadeIn_1.5s_ease-in-out]" data-aos="zoom-in">فندق النيل</h1>
+            <div class="animate-[slideInUp_1s_ease-in-out]">
+                <button class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    احجز الآن
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        @keyframes pan {
+            0% { transform: scale(1) translateX(0); }
+            50% { transform: scale(1.1) translateX(5%); }
+            100% { transform: scale(1) translateX(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideInUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">عن الفندق</h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10" data-aos="fade-right">
+                    <img src="http://static.photos/cityscape/1024x576/23" alt="فندق النيل" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <p class="text-lg mb-6 leading-relaxed">
+                        يقع فندق النيل الفاخر في قلب القاهرة مع إطلالة ساحرة على نهر النيل الخالد. يتميز الفندق بتصميم عصري يجمع بين الأصالة والرفاهية، حيث يوفر لضيوفه تجربة إقامة لا تُنسى.
+                    </p>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-yellow-500 mr-2 mt-1"></i>
+                            <span>100 غرفة وجناح فاخر بتصاميم أنيقة</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-yellow-500 mr-2 mt-1"></i>
+                            <span>مسبح لا متناهي على السطح مع إطلالة بانورامية</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-yellow-500 mr-2 mt-1"></i>
+                            <span>منتجع صحي وسبا عالمي المستوى</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-yellow-500 mr-2 mt-1"></i>
+                            <span>قاعات اجتماعات وأفراح فاخرة</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-feather="check-circle" class="text-yellow-500 mr-2 mt-1"></i>
+                            <span>مطاعم تقدّم أرقى المأكولات المحلية والعالمية</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">الخدمات</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition" data-aos="flip-up">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="wifi" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">واي فاي مجاني</h3>
+                    <p>اتصال إنترنت عالي السرعة في جميع أنحاء الفندق</p>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition" data-aos="flip-up" data-aos-delay="100">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="car" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">نقل من المطار</h3>
+                    <p>خدمة نقل مريحة من وإلى المطار بسيارات فاخرة</p>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition" data-aos="flip-up" data-aos-delay="200">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="shield" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">خدمة حجز مواقف</h3>
+                    <p>مواقف آمنة ومغطاة لسيارات الضيوف</p>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition" data-aos="flip-up" data-aos-delay="300">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="clock" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">كونسيرج 24/7</h3>
+                    <p>فريق خدمة ضيوف متاح على مدار الساعة</p>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition" data-aos="flip-up" data-aos-delay="400">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="activity" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">نادي صحي</h3>
+                    <p>صالة رياضية مجهزة بأحدث الأجهزة</p>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition" data-aos="flip-up" data-aos-delay="500">
+                    <div class="text-yellow-500 mb-4">
+                        <i data-feather="anchor" class="w-12 h-12"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">رحلات نيلية</h3>
+                    <p>تنظيم رحلات نيلية خاصة للضيوف</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">الغرف والأجنحة</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Room 1 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition transform hover:-translate-y-2" data-aos="zoom-in">
+                    <img src="https://imageio.forbes.com/specials-images/imageserve/652f603a91415a3d647fc207/0x0.jpg?fit=bounds&format=jpg&height=900&width=1600" alt="غرفة عادية" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">غرفة عادية</h3>
+                        <p class="text-gray-600 mb-4">غرفة مريحة مع إطلالة جزئية على النيل</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-500 font-bold">$120/ليلة</span>
+                            <button class="text-blue-900 hover:text-blue-700 font-medium">تفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Room 2 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition transform hover:-translate-y-2" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://i.pinimg.com/736x/a3/f1/7d/a3f17df381f2c9fc3f0047a9922e80c4.jpg" alt="غرفة ديلوكس" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">غرفة ديلوكس</h3>
+                        <p class="text-gray-600 mb-4">غرفة فسيحة مع إطلالة كاملة على النيل</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-500 font-bold">$180/ليلة</span>
+                            <button class="text-blue-900 hover:text-blue-700 font-medium">تفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Room 3 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition transform hover:-translate-y-2" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://i.pinimg.com/564x/64/8c/6f/648c6fbc2b4da9c936d70d0468d6d880.jpg" alt="جناح تنفيذي" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">جناح تنفيذي</h3>
+                        <p class="text-gray-600 mb-4">جناح فاخر مع صالة استقبال وخدمات خاصة</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-500 font-bold">$280/ليلة</span>
+                            <button class="text-blue-900 hover:text-blue-700 font-medium">تفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Room 4 -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition transform hover:-translate-y-2" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://i.pinimg.com/originals/6f/72/35/6f7235447ca2c37edf7df110269d363b.jpg" alt="جناح ملكي" class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">جناح ملكي</h3>
+                        <p class="text-gray-600 mb-4">جناح فاخر بمساحة كبيرة مع جميع وسائل الراحة</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-500 font-bold">$450/ليلة</span>
+                            <button class="text-blue-900 hover:text-blue-700 font-medium">تفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurants Section -->
+    <section id="restaurants" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">المطاعم</h2>
+            <div class="flex flex-col md:flex-row items-center mb-20">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10" data-aos="fade-right">
+                    <img src="http://static.photos/restaurant/1024x576/1" alt="مطعم الكنانة" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <h3 class="text-2xl font-bold mb-4 text-yellow-600">مطعم الكنانة</h3>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        يقدم مطعم الكنانة أشهى المأكولات المصرية الأصيلة في أجواء تراثية فاخرة. يتميز المطعم بطهاة خبراء في تحضير الأطباق التقليدية بأسلوب عصري.
+                    </p>
+                    <div class="flex items-center text-gray-600">
+                        <i data-feather="clock" class="mr-2"></i>
+                        <span>فتح: 12:00 ظهراً - 11:00 مساءً</span>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col md:flex-row-reverse items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pl-10" data-aos="fade-left">
+                    <img src="http://static.photos/restaurant/1024x576/2" alt="مطعم لا فيستا" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold mb-4 text-yellow-600">مطعم لا فيستا</h3>
+                    <p class="text-lg mb-6 leading-relaxed">
+                        يقدم مطعم لا فيستا تجربة عالمية مع قائمة طعام متنوعة من المأكولات العالمية والإيطالية والفرنسية. يتميز المطعم بإطلالة ساحرة على النيل.
+                    </p>
+                    <div class="flex items-center text-gray-600">
+                        <i data-feather="clock" class="mr-2"></i>
+                        <span>فتح: 7:00 صباحاً - 11:00 مساءً</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities Section -->
+    <section id="activities" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">الأنشطة</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Activity 1 -->
+                <div class="relative rounded-lg overflow-hidden h-64" data-aos="fade-up">
+                    <img src="http://static.photos/travel/640x360/1" alt="رحلات نيلية" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">رحلات نيلية</h3>
+                        <p>استمتع برحلة نيلية خاصة مع العشاء</p>
+                    </div>
+                </div>
+                
+                <!-- Activity 2 -->
+                <div class="relative rounded-lg overflow-hidden h-64" data-aos="fade-up" data-aos-delay="100">
+                    <img src="http://static.photos/cityscape/640x360/2" alt="جولات سياحية" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">جولات سياحية</h3>
+                        <p>جولات مصحوبة بمرشدين لأهم المعالم</p>
+                    </div>
+                </div>
+                
+                <!-- Activity 3 -->
+                <div class="relative rounded-lg overflow-hidden h-64" data-aos="fade-up" data-aos-delay="200">
+                    <img src="http://static.photos/event/640x360/3" alt="أمسيات ثقافية" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">أمسيات ثقافية</h3>
+                        <p>عروض موسيقية وتراثية على السطح</p>
+                    </div>
+                </div>
+                
+                <!-- Activity 4 -->
+                <div class="relative rounded-lg overflow-hidden h-64" data-aos="fade-up" data-aos-delay="300">
+                    <img src="http://static.photos/wellness/640x360/4" alt="جلسات استرخاء" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-80"></div>
+                    <div class="absolute bottom-0 left-0 p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">جلسات استرخاء</h3>
+                        <p>جلسات يوغا ومساج في المنتجع الصحي</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-blue-900 text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16">آراء العملاء</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-blue-800 p-8 rounded-lg" data-aos="fade-up">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/1" alt="محمد أحمد" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">محمد أحمد</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic">"تجربة رائعة في فندق النيل، الغرف نظيفة وفخمة، والخدمة ممتازة، والإطلالة على النيل لا تقارن."</p>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="bg-blue-800 p-8 rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/2" alt="سارة خالد" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">سارة خالد</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic">"أفضل فندق في القاهرة، الموقع ممتاز والموظفون محترفون جداً. خاصة مطعم الكنانة الذي يقدم أطيب الأكلات المصرية."</p>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="bg-blue-800 p-8 rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <img src="http://static.photos/people/200x200/3" alt="علي محمود" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">علي محمود</h4>
+                            <div class="flex text-yellow-400">
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                                <i data-feather="star" class="w-4 h-4"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic">"الجناح الملكي يستحق كل قرش، المساحة كبيرة والخدمة لا مثيل لها. سأعود بالتأكيد في زيارتي القادمة للقاهرة."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-16 text-blue-900">اتصل بنا</h2>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-10" data-aos="fade-right">
+                    <h3 class="text-2xl font-bold mb-6">معلومات التواصل</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i data-feather="map-pin" class="text-yellow-500 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">العنوان</h4>
+                                <p>شارع الكورنيش، القاهرة، مصر</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="phone" class="text-yellow-500 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">الهاتف</h4>
+                                <p>+20 2 1234 5678</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="mail" class="text-yellow-500 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold">البريد الإلكتروني</h4>
+                                <p>info@nilehotel.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-10">
+                        <h3 class="text-2xl font-bold mb-6">مواعيد العمل</h3>
+                        <div class="space-y-2">
+                            <p>الاستقبال: 24 ساعة</p>
+                            <p>المطاعم: 7:00 صباحاً - 11:00 مساءً</p>
+                            <p>السبا: 9:00 صباحاً - 9:00 مساءً</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium">الاسم الكامل</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">البريد الإلكتروني</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                        </div>
+                        <div>
+                            <label for="phone" class="block mb-2 font-medium">رقم الهاتف</label>
+                            <input type="tel" id="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500">
+                        </div>
+                        <div>
+                            <label for="message" class="block mb-2 font-medium">الرسالة</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-6 rounded-lg transition duration-300">
+                            إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA -->
+    <section class="py-16 bg-yellow-500 text-blue-900">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-6">استمتع بإقامة فاخرة على ضفاف النيل</h2>
+            <p class="text-xl mb-8">احجز غرفتك الآن واحصل على أفضل العروض والخصومات</p>
+            <button class="bg-blue-900 hover:bg-blue-800 text-white font-bold py-4 px-12 rounded-full text-lg transition duration-300 transform hover:scale-105">
+                احجز الآن
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">فندق النيل</h3>
+                    <p class="mb-4">فندق فاخر يقدم تجربة إقامة لا تُنسى في قلب القاهرة مع إطلالة ساحرة على نهر النيل.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-yellow-400 transition"><i data-feather="facebook"></i></a>
+                        <a href="#" class="hover:text-yellow-400 transition"><i data-feather="twitter"></i></a>
+                        <a href="#" class="hover:text-yellow-400 transition"><i data-feather="instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">روابط سريعة</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="hover:text-yellow-400 transition">الرئيسية</a></li>
+                        <li><a href="#about" class="hover:text-yellow-400 transition">عن الفندق</a></li>
+                        <li><a href="#rooms" class="hover:text-yellow-400 transition">الغرف والأجنحة</a></li>
+                        <li><a href="#restaurants" class="hover:text-yellow-400 transition">المطاعم</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">روابط إضافية</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="hover:text-yellow-400 transition">الخدمات</a></li>
+                        <li><a href="#activities" class="hover:text-yellow-400 transition">الأنشطة</a></li>
+                        <li><a href="#contact" class="hover:text-yellow-400 transition">اتصل بنا</a></li>
+                        <li><a href="#" class="hover:text-yellow-400 transition">سياسة الخصوصية</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-bold mb-4">النشرة البريدية</h3>
+                    <p class="mb-4">اشترك في نشرتنا البريدية لتصلك أحدث العروض والتخفيضات</p>
+                    <div class="flex">
+                        <input type="email" placeholder="بريدك الإلكتروني" class="px-4 py-2 w-full rounded-r-lg focus:outline-none text-gray-800">
+                        <button class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 px-4 rounded-l-lg">
+                            <i data-feather="send"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-12 pt-8 text-center">
+                <p>&copy; 2023 فندق النيل. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
